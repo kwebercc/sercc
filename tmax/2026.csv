@@ -22535,6 +22535,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-12-16,304555,Tmax,Lake Placid,NY,60,1st warmest,1,* Based on 110 year periods at this station,32,110,44.3042,-73.9839,
 2026-12-16,307742,Tmax,New York--Newark,NY,61,1st warmest,1,* Based on 31 year periods at this station,20,31,41.3325,-73.837,
 2026-12-16,437054,Tmax,Saint Johnsbury,VT,59,1st warmest,1,* Based on 129 year periods at this station,26,129,44.42,-72.01944,
+2026-12-17,501684,Tmax,Chicken,AK,18,1st warmest,1,* Based on 32 year periods at this station,25,32,64.09167,-141.92111,
 2026-12-18,427064,Tmax,Provo,UT,50,T-1st warmest,1*,* Based on 58 year periods at this station,10,58,40.24583,-111.65083,
 2026-12-19,SUXthr,Tmax,Sioux City,IA,55,1st warmest,1,* Based on 138 year periods at this station,23,138,42.39169,-96.37948,
 2026-12-19,FARthr,Tmax,Fargo,ND,46,T-1st warmest,1*,* Based on 146 year periods at this station,24,146,46.92424,-96.81186,
