@@ -91,11 +91,11 @@ async function getRecs(date) {
         type,
         city: d.city,
         state: d.state,
-        value: d.value,
+        value_F: d.value,
         ranktext: d.ranktext,
         rank: d.rank,
-        dfnlabel: d.dfnlabel,
-        dfn: parseFloat(d.dfn),                                    // strips any + sign
+        POR: d.dfnlabel,
+        anomaly: parseFloat(d.dfn),                                    // strips any + sign
         years: parseInt(String(d.dfnlabel ?? "").match(/\d+/)?.[0], 10),
         lat: d.lat,
         lon: d.lon,
