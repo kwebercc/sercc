@@ -1,0 +1,52 @@
+name: Daily temperature records
+
+on:
+  schedule:
+    - cron: "23 11 * * *"
+    - cron: "23 17 * * *"
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Backfill start date (YYYY-MM-DD). Leave blank to check yesterday."
+        required: false
+      end:
+        description: "Backfill end date (YYYY-MM-DD). Leave blank to use the start date."
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-records
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Fetch records from SERCC
+        run: node scripts/fetch-records.mjs
+        env:
+          START_DATE: ${{ inputs.start }}
+          END_DATE: ${{ inputs.end }}
+
+      - name: Commit new records
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A tmax tmin 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No new records to commit."
+            exit 0
+          fi
+          git commit -m "Records update $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git pull --rebase
+          git push
