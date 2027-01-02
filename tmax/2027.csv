@@ -1,0 +1,7 @@
+date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
+2027-01-01,UNRS2thr,Tmax,Rapid City,SD,64,T-1st warmest,1*,* Based on 117 year periods at this station,28,117,44.0727,-103.2108,
+2027-01-01,SJUthr,Tmax,San Juan,PR,90,1st warmest,1,* Based on 129 year periods at this station,7,129,18.4325,-66.01083,
+2027-01-01,RAPthr,Tmax,Rapid City,SD,64,1st warmest,1,* Based on 85 year periods at this station,28,85,44.04582,-103.05442,
+2027-01-01,MAFthr,Tmax,Midland-Odessa,TX,76,T-1st warmest,1*,* Based on 96 year periods at this station,18,96,31.94754,-102.20859,
+2027-01-01,GJTthr,Tmax,Grand Junction,CO,59,1st warmest,1,* Based on 135 year periods at this station,23,135,39.13437,-108.54081,
+2027-01-01,CPRthr,Tmax,Casper,WY,55,1st warmest,1,* Based on 88 year periods at this station,21,88,42.89778,-106.47361,
