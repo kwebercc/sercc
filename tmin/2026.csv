@@ -34,7 +34,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-01-08,503665,Tmin,Homer,AK,-12,1st coldest,1,* Based on 91 year periods at this station,-30,91,59.64196,-151.49098,
 2026-01-08,503905,Tmin,Iliamna,AK,-26,1st coldest,1,* Based on 84 year periods at this station,-37,84,59.74922,-154.90903,
 2026-01-08,506867,Tmin,Palmer,AK,-23,T-1st coldest,1*,* Based on 29 year periods at this station,-31,29,61.59505,-149.09175,
-2026-01-08,508976,Tmin,Talkeetna,AK,-38,1st coldest,1,* Based on 104 year periods at this station,-42,104,62.32,-150.095,TRUE
+2026-01-08,508976,Tmin,Talkeetna,AK,-38,1st coldest,1,* Based on 104 year periods at this station,-42,104,62.32,-150.095,
 2026-01-08,TKAthr,Tmin,Talkeetna,AK,-38,1st coldest,1,* Based on 85 year periods at this station,-42,85,62.31978,-150.09744,
 2026-01-09,500275,Tmin,Anchorage,AK,-16,1st coldest,1,* Based on 28 year periods at this station,-26,28,61.15611,-149.98361,
 2026-01-09,49469,Tmin,Watsonville,CA,31,1st coldest,1,* Based on 27 year periods at this station,-9,27,36.93936,-121.79001,
@@ -98,6 +98,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-01-16,15553,Tmin,Montgomery,AL,19,1st coldest,1,* Based on 26 year periods at this station,-21,26,32.26,-86.21806,
 2026-01-17,381814,Tmin,Clinton,SC,15,T-1st coldest,1*,* Based on 26 year periods at this station,-17,26,34.4715,-81.88465,
 2026-01-17,503160,Tmin,,AK,-27,T-1st coldest,1*,* Based on 24 year periods at this station,-24,24,65.00333,-147.34083,
+2026-01-17,668812,Tmin,San Juan,PR,23,1st coldest,1,* Based on 71 year periods at this station,-49,71,18.4325,-66.01083,
 2026-01-17,97171,Tmin,Broxton,GA,21,T-1st coldest,1*,* Based on 25 year periods at this station,-15,25,31.69528,-82.92389,
 2026-01-17,89401,Tmin,Wauchula,FL,27,T-1st coldest,1*,* Based on 92 year periods at this station,-20,92,27.54778,-81.79944,
 2026-01-17,87304,Tmin,,FL,36,1st coldest,1,* Based on 22 year periods at this station,-17,22,27.09972,-80.26278,
@@ -163,7 +164,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-01-23,135844,Tmin,Muscatine,IA,-13,1st coldest,1,* Based on 26 year periods at this station,-26,26,41.47139,-91.04639,
 2026-01-23,136719,Tmin,Pocahontas,IA,-22,T-1st coldest,1*,* Based on 116 year periods at this station,-29,116,42.72917,-94.66139,
 2026-01-23,137702,Tmin,Sioux City,IA,-11,T-1st coldest,1*,* Based on 27 year periods at this station,-19,27,42.39639,-96.37778,
-2026-01-23,202846,Tmin,Flint,MI,-17,1st coldest,1,* Based on 134 year periods at this station,-32,134,42.96667,-83.74944,TRUE
+2026-01-23,202846,Tmin,Flint,MI,-17,1st coldest,1,* Based on 134 year periods at this station,-32,134,42.96667,-83.74944,
 2026-01-23,205434,Tmin,Midland,MI,-15,1st coldest,1,* Based on 56 year periods at this station,-30,56,43.60889,-84.20111,
 2026-01-23,206007,Tmin,Northport,MI,-1,T-1st coldest,1*,* Based on 24 year periods at this station,-18,24,45.13222,-85.64722,
 2026-01-23,208706,Tmin,,MI,-19,1st coldest,1,* Based on 24 year periods at this station,-24,24,46.52664,-88.64243,
@@ -236,7 +237,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-01-24,201435,Tmin,,MI,-33,1st coldest,1,* Based on 23 year periods at this station,-35,23,46.49909,-87.84506,
 2026-01-24,201502,Tmin,Chelsea,MI,-21,1st coldest,1,* Based on 25 year periods at this station,-36,25,42.32639,-84.01333,
 2026-01-24,202691,Tmin,Farmington,MI,-12,1st coldest,1,* Based on 22 year periods at this station,-26,22,42.46694,-83.3625,
-2026-01-24,202846,Tmin,Flint,MI,-24,1st coldest,1,* Based on 134 year periods at this station,-39,134,42.96667,-83.74944,TRUE
+2026-01-24,202846,Tmin,Flint,MI,-24,1st coldest,1,* Based on 134 year periods at this station,-39,134,42.96667,-83.74944,
 2026-01-24,203025,Tmin,Fremont,MI,-13,1st coldest,1,* Based on 25 year periods at this station,-28,25,43.44527,-86.02646,
 2026-01-24,203170,Tmin,Gladwin,MI,-16,1st coldest,1,* Based on 114 year periods at this station,-27,114,43.97583,-84.49083,
 2026-01-24,203278,Tmin,Goodrich,MI,-22,1st coldest,1,* Based on 22 year periods at this station,-36,22,42.91639,-83.50972,
@@ -247,7 +248,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-01-24,204655,Tmin,Lapeer,MI,-16,1st coldest,1,* Based on 72 year periods at this station,-30,72,43.06083,-83.3075,
 2026-01-24,205434,Tmin,Midland,MI,-14,1st coldest,1,* Based on 55 year periods at this station,-29,55,43.60889,-84.20111,
 2026-01-24,205603,Tmin,Morenci,MI,-10,1st coldest,1,* Based on 24 year periods at this station,-23,24,41.72167,-84.21472,
-2026-01-24,205712,Tmin,Muskegon,MI,-7,1st coldest,1,* Based on 125 year periods at this station,-27,125,43.17111,-86.23667,TRUE
+2026-01-24,205712,Tmin,Muskegon,MI,-7,1st coldest,1,* Based on 125 year periods at this station,-27,125,43.17111,-86.23667,
 2026-01-24,206007,Tmin,Northport,MI,0,1st coldest,1,* Based on 24 year periods at this station,-17,24,45.13222,-85.64722,
 2026-01-24,206300,Tmin,Owosso,MI,-14,T-1st coldest,1*,* Based on 124 year periods at this station,-29,124,43.01611,-84.18,
 2026-01-24,208706,Tmin,,MI,-24,1st coldest,1,* Based on 24 year periods at this station,-29,24,46.52664,-88.64243,
@@ -429,7 +430,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-01-25,415342,Tmin,Longview,TX,20,1st coldest,1,* Based on 25 year periods at this station,-17,25,32.39094,-94.71396,
 2026-01-25,415411,Tmin,Lubbock,TX,2,1st coldest,1,* Based on 80 year periods at this station,-26,80,33.66578,-101.8233,
 2026-01-25,415702,Tmin,McAllen,TX,35,1st coldest,1,* Based on 63 year periods at this station,-18,63,26.17912,-98.2445,
-2026-01-25,415890,Tmin,Midland,TX,7,1st coldest,1,* Based on 96 year periods at this station,-26,96,31.94306,-102.19056,TRUE
+2026-01-25,415890,Tmin,Midland,TX,7,1st coldest,1,* Based on 96 year periods at this station,-26,96,31.94306,-102.19056,
 2026-01-25,415958,Tmin,Mineral Wells,TX,9,1st coldest,1,* Based on 72 year periods at this station,-24,72,32.78155,-98.06023,
 2026-01-25,416275,Tmin,New Braunfels,TX,21,T-1st coldest,1*,* Based on 26 year periods at this station,-20,26,29.70887,-98.04585,
 2026-01-25,416750,Tmin,Palacios,TX,26,1st coldest,1,* Based on 82 year periods at this station,-20,82,28.7248,-96.25353,
@@ -625,7 +626,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-01-26,415411,Tmin,Lubbock,TX,-2,1st coldest,1,* Based on 80 year periods at this station,-30,80,33.66578,-101.8233,
 2026-01-26,415424,Tmin,,TX,21,T-1st coldest,1*,* Based on 78 year periods at this station,-17,78,31.23593,-94.75468,
 2026-01-26,415702,Tmin,McAllen,TX,30,1st coldest,1,* Based on 62 year periods at this station,-23,62,26.17912,-98.2445,
-2026-01-26,415890,Tmin,Midland,TX,3,1st coldest,1,* Based on 96 year periods at this station,-30,96,31.94306,-102.19056,TRUE
+2026-01-26,415890,Tmin,Midland,TX,3,1st coldest,1,* Based on 96 year periods at this station,-30,96,31.94306,-102.19056,
 2026-01-26,415958,Tmin,Mineral Wells,TX,11,1st coldest,1,* Based on 72 year periods at this station,-23,72,32.78155,-98.06023,
 2026-01-26,416275,Tmin,New Braunfels,TX,19,1st coldest,1,* Based on 26 year periods at this station,-22,26,29.70887,-98.04585,
 2026-01-26,416750,Tmin,Palacios,TX,26,1st coldest,1,* Based on 82 year periods at this station,-21,82,28.7248,-96.25353,
@@ -1050,7 +1051,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-01-31,288201,Tmin,Lumberton Township,NJ,4,1st coldest,1,* Based on 27 year periods at this station,-18,27,39.94076,-74.84075,
 2026-01-31,300343,Tmin,Avon,NY,-12,1st coldest,1,* Based on 98 year periods at this station,-27,98,42.92,-77.75556,
 2026-01-31,303184,Tmin,Geneva,NY,-8,T-1st coldest,1*,* Based on 55 year periods at this station,-23,55,42.87667,-77.03083,
-2026-01-31,304130,Tmin,Islip,NY,0,1st coldest,1,* Based on 43 year periods at this station,-24,43,40.79389,-73.10167,TRUE
+2026-01-31,304130,Tmin,Islip,NY,0,1st coldest,1,* Based on 43 year periods at this station,-24,43,40.79389,-73.10167,
 2026-01-31,310308,Tmin,Bent Creek,NC,10,1st coldest,1,* Based on 25 year periods at this station,-16,25,35.4945,-82.6142,
 2026-01-31,310310,Tmin,Avery Creek,NC,11,1st coldest,1,* Based on 25 year periods at this station,-16,25,35.4185,-82.5567,
 2026-01-31,310627,Tmin,Beaufort,NC,22,1st coldest,1,* Based on 25 year periods at this station,-14,25,34.73258,-76.65659,
@@ -1058,7 +1059,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-01-31,330058,Tmin,Akron,OH,-9,1st coldest,1,* Based on 78 year periods at this station,-29,78,40.91811,-81.44342,
 2026-01-31,330063,Tmin,Akron,OH,-20,1st coldest,1,* Based on 75 year periods at this station,-40,75,41.03732,-81.46341,
 2026-01-31,331576,Tmin,Cincinnati,OH,-10,1st coldest,1,* Based on 72 year periods at this station,-33,72,39.106,-84.41609,
-2026-01-31,331786,Tmin,Columbus,OH,-9,1st coldest,1,* Based on 79 year periods at this station,-31,79,39.99139,-82.88083,TRUE
+2026-01-31,331786,Tmin,Columbus,OH,-9,1st coldest,1,* Based on 79 year periods at this station,-31,79,39.99139,-82.88083,
 2026-01-31,332156,Tmin,New Philadelphia--Dover,OH,-15,1st coldest,1,* Based on 79 year periods at this station,-34,79,40.4056,-81.3435,
 2026-01-31,332160,Tmin,New Philadelphia--Dover,OH,-15,1st coldest,1,* Based on 79 year periods at this station,-34,79,40.38861,-81.34333,
 2026-01-31,332786,Tmin,Findlay,OH,-7,T-1st coldest,1*,* Based on 85 year periods at this station,-27,85,41.01369,-83.66814,
@@ -1204,7 +1205,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-02-01,367782,Tmin,Salina,PA,-12,1st coldest,1,* Based on 72 year periods at this station,-31,72,40.51,-79.54583,
 2026-02-01,380170,Tmin,Centerville,SC,15,1st coldest,1,* Based on 77 year periods at this station,-19,77,34.498,-82.70924,
 2026-02-01,381479,Tmin,Blythewood,SC,12,T-1st coldest,1*,* Based on 30 year periods at this station,-18,30,34.21717,-81.07558,
-2026-02-01,381544,Tmin,North Charleston,SC,20,1st coldest,1,* Based on 97 year periods at this station,-20,97,32.89861,-80.04028,TRUE
+2026-02-01,381544,Tmin,North Charleston,SC,20,1st coldest,1,* Based on 97 year periods at this station,-20,97,32.89861,-80.04028,
 2026-02-01,381549,Tmin,Charleston,SC,22,1st coldest,1,* Based on 134 year periods at this station,-22,134,32.78,-79.93194,
 2026-02-01,381645,Tmin,Chesterfield,SC,15,1st coldest,1,* Based on 26 year periods at this station,-18,26,34.72709,-80.03754,
 2026-02-01,381814,Tmin,Clinton,SC,12,1st coldest,1,* Based on 26 year periods at this station,-21,26,34.4715,-81.88465,
@@ -1386,7 +1387,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-02-02,314996,Tmin,Lincolnton,NC,2,1st coldest,1,* Based on 74 year periods at this station,-29,74,35.4606,-81.3296,
 2026-02-02,315116,Tmin,Longwood,NC,8,1st coldest,1,* Based on 54 year periods at this station,-27,54,34.01028,-78.545,
 2026-02-02,315177,Tmin,Lumberton,NC,7,1st coldest,1,* Based on 117 year periods at this station,-26,117,34.62694,-79.025,
-2026-02-02,315182,Tmin,Lumberton,NC,-1,1st coldest,1,* Based on 36 year periods at this station,-37,36,34.60806,-79.05917,TRUE
+2026-02-02,315182,Tmin,Lumberton,NC,-1,1st coldest,1,* Based on 36 year periods at this station,-37,36,34.60806,-79.05917,
 2026-02-02,315340,Tmin,Marion,NC,5,T-1st coldest,1*,* Based on 118 year periods at this station,-24,118,35.6847,-82.0084,
 2026-02-02,315356,Tmin,Marshall,NC,-5,1st coldest,1,* Based on 122 year periods at this station,-29,122,35.80336,-82.66573,
 2026-02-02,315771,Tmin,Monroe,NC,10,T-1st coldest,1*,* Based on 126 year periods at this station,-21,126,34.97972,-80.52333,
@@ -1410,7 +1411,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-02-02,368361,Tmin,,PA,-11,1st coldest,1,* Based on 30 year periods at this station,-26,30,41.81667,-80.43333,
 2026-02-02,380184,Tmin,Andrews,SC,15,1st coldest,1,* Based on 57 year periods at this station,-19,57,33.44083,-79.56722,
 2026-02-02,381479,Tmin,Blythewood,SC,7,1st coldest,1,* Based on 31 year periods at this station,-23,31,34.21717,-81.07558,
-2026-02-02,381544,Tmin,North Charleston,SC,19,T-1st coldest,1*,* Based on 97 year periods at this station,-21,97,32.89861,-80.04028,TRUE
+2026-02-02,381544,Tmin,North Charleston,SC,19,T-1st coldest,1*,* Based on 97 year periods at this station,-21,97,32.89861,-80.04028,
 2026-02-02,381633,Tmin,Gayle Mill,SC,6,1st coldest,1,* Based on 95 year periods at this station,-24,95,34.68472,-81.19583,
 2026-02-02,381645,Tmin,Chesterfield,SC,9,1st coldest,1,* Based on 26 year periods at this station,-24,26,34.72709,-80.03754,
 2026-02-02,381814,Tmin,Clinton,SC,9,1st coldest,1,* Based on 24 year periods at this station,-24,24,34.4715,-81.88465,
@@ -1570,7 +1571,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-02-03,314860,Tmin,Laurinburg,NC,7,1st coldest,1,* Based on 79 year periods at this station,-27,79,34.75083,-79.46639,
 2026-02-03,315116,Tmin,Longwood,NC,7,1st coldest,1,* Based on 54 year periods at this station,-28,54,34.01028,-78.545,
 2026-02-03,315177,Tmin,Lumberton,NC,7,1st coldest,1,* Based on 116 year periods at this station,-27,116,34.62694,-79.025,
-2026-02-03,315182,Tmin,Lumberton,NC,12,1st coldest,1,* Based on 36 year periods at this station,-24,36,34.60806,-79.05917,TRUE
+2026-02-03,315182,Tmin,Lumberton,NC,12,1st coldest,1,* Based on 36 year periods at this station,-24,36,34.60806,-79.05917,
 2026-02-03,315356,Tmin,Marshall,NC,-5,1st coldest,1,* Based on 121 year periods at this station,-29,121,35.80336,-82.66573,
 2026-02-03,316001,Tmin,Murphy,NC,0,1st coldest,1,* Based on 55 year periods at this station,-26,55,35.0714,-83.9684,
 2026-02-03,316096,Tmin,Newport,NC,14,1st coldest,1,* Based on 29 year periods at this station,-21,29,34.77639,-76.87694,
@@ -1738,7 +1739,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-02-08,301979,Tmin,Dansville,NY,-9,1st coldest,1,* Based on 30 year periods at this station,-27,30,42.56985,-77.71426,
 2026-02-08,302198,Tmin,Dunkirk--Fredonia,NY,-14,1st coldest,1,* Based on 29 year periods at this station,-32,29,42.4932,-79.27623,
 2026-02-08,302454,Tmin,,NY,-19,1st coldest,1,* Based on 26 year periods at this station,-29,26,42.33278,-75.22972,
-2026-02-08,304130,Tmin,Islip,NY,4,1st coldest,1,* Based on 43 year periods at this station,-20,43,40.79389,-73.10167,TRUE
+2026-02-08,304130,Tmin,Islip,NY,4,1st coldest,1,* Based on 43 year periods at this station,-20,43,40.79389,-73.10167,
 2026-02-08,304575,Tmin,,NY,-15,1st coldest,1,* Based on 40 year periods at this station,-26,40,42.44861,-74.46528,
 2026-02-08,305803,Tmin,New York,NY,3,T-1st coldest,1*,* Based on 65 year periods at this station,-23,65,40.63915,-73.7639,
 2026-02-08,306085,Tmin,Norwich,NY,-20,1st coldest,1,* Based on 115 year periods at this station,-30,115,42.51167,-75.51972,
@@ -1819,7 +1820,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-02-09,302454,Tmin,,NY,-12,1st coldest,1,* Based on 24 year periods at this station,-23,24,42.33278,-75.22972,
 2026-02-09,303294,Tmin,Glens Falls,NY,-20,1st coldest,1,* Based on 81 year periods at this station,-29,81,43.33849,-73.61024,
 2026-02-09,303983,Tmin,Hornell,NY,-15,1st coldest,1,* Based on 27 year periods at this station,-27,27,42.34889,-77.70444,
-2026-02-09,304130,Tmin,Islip,NY,10,1st coldest,1,* Based on 43 year periods at this station,-14,43,40.79389,-73.10167,TRUE
+2026-02-09,304130,Tmin,Islip,NY,10,1st coldest,1,* Based on 43 year periods at this station,-14,43,40.79389,-73.10167,
 2026-02-09,304207,Tmin,,NY,-19,1st coldest,1,* Based on 51 year periods at this station,-34,51,42.10972,-79.15861,
 2026-02-09,304575,Tmin,,NY,-14,1st coldest,1,* Based on 40 year periods at this station,-25,40,42.44861,-74.46528,
 2026-02-09,304808,Tmin,Little Valley,NY,-19,1st coldest,1,* Based on 82 year periods at this station,-31,82,42.24722,-78.8125,
@@ -2040,7 +2041,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-02-24,10116,Tmin,Alabaster,AL,20,1st coldest,1,* Based on 31 year periods at this station,-22,31,33.17835,-86.78178,
 2026-02-25,221880,Tmin,Columbus,MS,22,1st coldest,1,* Based on 42 year periods at this station,-20,42,33.46778,-88.38472,
 2026-02-25,280734,Tmin,Belvidere,NJ,8,1st coldest,1,* Based on 40 year periods at this station,-13,40,40.82917,-75.08361,
-2026-02-25,304130,Tmin,Islip,NY,11,1st coldest,1,* Based on 43 year periods at this station,-16,43,40.79389,-73.10167,TRUE
+2026-02-25,304130,Tmin,Islip,NY,11,1st coldest,1,* Based on 43 year periods at this station,-16,43,40.79389,-73.10167,
 2026-02-25,313152,Tmin,Rutherfordton,NC,16,T-1st coldest,1*,* Based on 21 year periods at this station,-15,21,35.3125,-81.98889,
 2026-02-25,316380,Tmin,Old Fort,NC,13,1st coldest,1,* Based on 27 year periods at this station,-15,27,35.66722,-82.12361,
 2026-02-25,387687,Tmin,Northlake,SC,17,1st coldest,1,* Based on 26 year periods at this station,-17,26,34.6111,-82.727,
@@ -2239,7 +2240,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-03-13,506867,Tmin,Palmer,AK,-12,1st coldest,1,* Based on 29 year periods at this station,-28,29,61.59505,-149.09175,
 2026-03-13,507502,Tmin,Portage,AK,-13,1st coldest,1,* Based on 28 year periods at this station,-30,28,60.78351,-148.84839,
 2026-03-14,456114,Tmin,Olympia,WA,24,1st coldest,1,* Based on 79 year periods at this station,-10,79,46.97371,-122.90493,
-2026-03-14,456858,Tmin,,WA,28,1st coldest,1,* Based on 60 year periods at this station,-9,60,47.9375,-124.555,TRUE
+2026-03-14,456858,Tmin,,WA,28,1st coldest,1,* Based on 60 year periods at this station,-9,60,47.9375,-124.555,
 2026-03-14,503304,Tmin,Glennallen,AK,-36,T-1st coldest,1*,* Based on 55 year periods at this station,-32,55,62.1086,-145.5331,
 2026-03-14,503475,Tmin,,AK,1,T-1st coldest,1*,* Based on 68 year periods at this station,-21,68,58.41111,-135.70889,
 2026-03-14,503504,Tmin,,AK,-12,1st coldest,1,* Based on 35 year periods at this station,-28,35,59.45028,-136.36139,
@@ -2494,7 +2495,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-03-17,124259,Tmin,Indianapolis,IN,16,1st coldest,1,* Based on 84 year periods at this station,-17,84,39.72515,-86.2816,
 2026-03-17,124715,Tmin,Lafayette,IN,15,T-1st coldest,1*,* Based on 71 year periods at this station,-15,71,40.2963,-86.9027,
 2026-03-17,130197,Tmin,,IA,6,1st coldest,1,* Based on 30 year periods at this station,-21,30,41.99045,-93.61852,
-2026-03-17,131314,Tmin,Cedar Rapids,IA,0,1st coldest,1,* Based on 71 year periods at this station,-27,71,41.88444,-91.70861,TRUE
+2026-03-17,131314,Tmin,Cedar Rapids,IA,0,1st coldest,1,* Based on 71 year periods at this station,-27,71,41.88444,-91.70861,
 2026-03-17,132203,Tmin,Des Moines,IA,5,1st coldest,1,* Based on 87 year periods at this station,-25,87,41.53395,-93.65313,
 2026-03-17,132367,Tmin,Dubuque,IA,3,1st coldest,1,* Based on 75 year periods at this station,-24,75,42.39834,-90.70913,
 2026-03-17,132725,Tmin,,IA,1,1st coldest,1,* Based on 30 year periods at this station,-23,30,43.40085,-94.74765,
@@ -2673,7 +2674,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-03-17,401792,Tmin,Clarksville,TN,22,1st coldest,1,* Based on 25 year periods at this station,-16,25,36.61689,-87.41174,
 2026-03-17,402685,Tmin,Dyersburg,TN,23,1st coldest,1,* Based on 70 year periods at this station,-18,70,36.00028,-89.41,
 2026-03-17,404556,Tmin,Jackson,TN,23,1st coldest,1,* Based on 76 year periods at this station,-17,76,35.59332,-88.91696,
-2026-03-17,405954,Tmin,Memphis,TN,25,1st coldest,1,* Based on 86 year periods at this station,-20,86,35.05639,-89.98639,TRUE
+2026-03-17,405954,Tmin,Memphis,TN,25,1st coldest,1,* Based on 86 year periods at this station,-20,86,35.05639,-89.98639,
 2026-03-17,405956,Tmin,Memphis,TN,25,1st coldest,1,* Based on 38 year periods at this station,-15,38,35.12972,-89.80361,
 2026-03-17,406272,Tmin,Jefferson City,TN,25,1st coldest,1,* Based on 31 year periods at this station,-15,31,36.16833,-83.40278,
 2026-03-17,406742,Tmin,Oak Ridge,TN,27,1st coldest,1,* Based on 28 year periods at this station,-13,28,36.023,-84.2337,
@@ -2798,7 +2799,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-03-17,18380,Tmin,Tuscaloosa,AL,29,1st coldest,1,* Based on 52 year periods at this station,-18,52,33.21194,-87.61611,
 2026-03-17,15635,Tmin,Moulton,AL,24,1st coldest,1,* Based on 68 year periods at this station,-17,68,34.48833,-87.29889,
 2026-03-17,15553,Tmin,Montgomery,AL,26,1st coldest,1,* Based on 27 year periods at this station,-24,27,32.26,-86.21806,
-2026-03-17,15478,Tmin,Mobile,AL,32,1st coldest,1,* Based on 79 year periods at this station,-18,79,30.68833,-88.24556,TRUE
+2026-03-17,15478,Tmin,Mobile,AL,32,1st coldest,1,* Based on 79 year periods at this station,-18,79,30.68833,-88.24556,
 2026-03-17,12372,Tmin,Dothan,AL,31,1st coldest,1,* Based on 63 year periods at this station,-18,63,31.31767,-85.44324,
 2026-03-17,10425,Tmin,Auburn,AL,28,1st coldest,1,* Based on 30 year periods at this station,-17,30,32.59917,-85.46528,
 2026-03-17,10390,Tmin,Athens,AL,25,1st coldest,1,* Based on 35 year periods at this station,-19,35,34.77528,-86.95083,
@@ -2958,7 +2959,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-03-18,98703,Tmin,Unionville,GA,28,1st coldest,1,* Based on 106 year periods at this station,-18,106,31.44611,-83.47667,
 2026-03-18,97847,Tmin,Port Wentworth,GA,31,1st coldest,1,* Based on 83 year periods at this station,-18,83,32.13133,-81.2023,TRUE
 2026-03-18,97171,Tmin,Broxton,GA,32,1st coldest,1,* Based on 25 year periods at this station,-14,25,31.69528,-82.92389,
-2026-03-18,95443,Tmin,Centerville,GA,26,1st coldest,1,* Based on 78 year periods at this station,-19,78,32.68472,-83.65278,TRUE
+2026-03-18,95443,Tmin,Centerville,GA,26,1st coldest,1,* Based on 78 year periods at this station,-19,78,32.68472,-83.65278,
 2026-03-18,94170,Tmin,Hawkinsville,GA,28,T-1st coldest,1*,* Based on 125 year periods at this station,-16,125,33.28417,-83.46806,
 2026-03-18,92517,Tmin,Ila,GA,28,T-1st coldest,1*,* Based on 29 year periods at this station,-13,29,34.1175,-83.30444,
 2026-03-18,92361,Tmin,Warwick,GA,30,1st coldest,1,* Based on 27 year periods at this station,-17,27,31.85361,-83.95917,
@@ -2987,7 +2988,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-03-18,30536,Tmin,Newport,AR,23,1st coldest,1,* Based on 60 year periods at this station,-19,60,35.4586,-91.0567,
 2026-03-18,15553,Tmin,Montgomery,AL,29,1st coldest,1,* Based on 27 year periods at this station,-21,27,32.26,-86.21806,
 2026-03-18,15550,Tmin,Montgomery,AL,30,1st coldest,1,* Based on 79 year periods at this station,-17,79,32.2997,-86.40745,TRUE
-2026-03-18,15478,Tmin,Mobile,AL,32,1st coldest,1,* Based on 79 year periods at this station,-18,79,30.68833,-88.24556,TRUE
+2026-03-18,15478,Tmin,Mobile,AL,32,1st coldest,1,* Based on 79 year periods at this station,-18,79,30.68833,-88.24556,
 2026-03-18,14193,Tmin,Jackson,AL,28,1st coldest,1,* Based on 42 year periods at this station,-18,42,31.52528,-87.92778,
 2026-03-18,13575,Tmin,Guntersville,AL,30,1st coldest,1,* Based on 30 year periods at this station,-14,30,34.33472,-86.32944,
 2026-03-18,13251,Tmin,Geneva,AL,28,T-1st coldest,1*,* Based on 49 year periods at this station,-16,49,31.03833,-85.87083,
@@ -3054,6 +3055,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-03-20,502871,Tmin,Ester,AK,-26,T-1st coldest,1*,* Based on 27 year periods at this station,-22,27,64.91111,-147.92417,
 2026-03-20,30286,Tmin,Ashdown,AR,24,1st coldest,1,* Based on 38 year periods at this station,-18,38,33.61944,-94.09944,
 2026-03-20,13251,Tmin,Geneva,AL,28,1st coldest,1,* Based on 50 year periods at this station,-17,50,31.03833,-85.87083,
+2026-03-21,417698,Tmin,Rockport,TX,0,1st coldest,1,* Based on 26 year periods at this station,-60,26,28.08366,-97.04669,
 2026-03-21,500490,Tmin,Fairbanks,AK,-23,1st coldest,1,* Based on 22 year periods at this station,-24,22,64.85528,-147.72167,
 2026-03-21,500770,Tmin,Big Delta,AK,-26,1st coldest,1,* Based on 83 year periods at this station,-30,83,63.99312,-145.72134,TRUE
 2026-03-21,501987,Tmin,Circle,AK,-35,1st coldest,1,* Based on 56 year periods at this station,-23,56,65.48611,-144.63639,
@@ -3160,7 +3162,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-03-30,442790,Tmin,Emporia,VA,18,1st coldest,1,* Based on 44 year periods at this station,-22,44,36.69833,-77.55972,
 2026-03-30,452670,Tmin,Everett,WA,29,1st coldest,1,* Based on 31 year periods at this station,-12,31,47.92322,-122.28308,
 2026-03-30,453826,Tmin,,WA,28,T-1st coldest,1*,* Based on 37 year periods at this station,-8,37,47.23361,-123.98972,
-2026-03-30,456858,Tmin,,WA,27,T-1st coldest,1*,* Based on 60 year periods at this station,-11,60,47.9375,-124.555,TRUE
+2026-03-30,456858,Tmin,,WA,27,T-1st coldest,1*,* Based on 60 year periods at this station,-11,60,47.9375,-124.555,
 2026-03-30,456914,Tmin,Raymond,WA,28,T-1st coldest,1*,* Based on 47 year periods at this station,-8,47,46.65333,-123.73,
 2026-03-30,500363,Tmin,,AK,13,1st coldest,1,* Based on 94 year periods at this station,-16,94,58.31833,-134.10028,
 2026-03-30,503502,Tmin,Haines,AK,14,1st coldest,1,* Based on 26 year periods at this station,-13,26,59.23172,-135.46634,
@@ -3174,9 +3176,11 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-03-31,678902,Tmin,,VI,68,1st coldest,1,* Based on 60 year periods at this station,-6,60,18.33333,-64.96667,
 2026-03-31,678905,Tmin,,VI,68,1st coldest,1,* Based on 60 year periods at this station,-6,60,18.33306,-64.96667,
 2026-04-03,502568,Tmin,,AK,-11,T-1st coldest,1*,* Based on 30 year periods at this station,-22,30,63.67459,-144.6041,
+2026-04-03,660426,Tmin,Arecibo,PR,0,1st coldest,1,* Based on 43 year periods at this station,-61,43,18.34944,-66.7525,
 2026-04-03,57034,Tmin,,CO,19,1st coldest,1,* Based on 29 year periods at this station,-11,29,39.52791,-107.71965,
 2026-04-03,51931,Tmin,,CO,10,T-1st coldest,1*,* Based on 29 year periods at this station,-15,29,40.49296,-107.52399,
 2026-04-03,45785,Tmin,Montague,CA,17,1st coldest,1,* Based on 30 year periods at this station,-15,30,41.78151,-122.471,
+2026-04-04,660426,Tmin,Arecibo,PR,0,1st coldest,1,* Based on 44 year periods at this station,-62,44,18.34944,-66.7525,
 2026-04-04,44749,Tmin,Lancaster,CA,30,1st coldest,1,* Based on 52 year periods at this station,-12,52,34.74111,-118.21167,
 2026-04-06,450844,Tmin,,WA,22,1st coldest,1,* Based on 57 year periods at this station,-9,57,48.99444,-117.35407,
 2026-04-07,208706,Tmin,,MI,2,1st coldest,1,* Based on 24 year periods at this station,-21,24,46.52664,-88.64243,
@@ -3184,6 +3188,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-04-07,213104,Tmin,Georgetown,MN,-3,1st coldest,1,* Based on 56 year periods at this station,-31,56,47.07917,-96.77583,
 2026-04-07,218421,Tmin,Two Harbors,MN,-1,1st coldest,1,* Based on 29 year periods at this station,-25,29,47.12528,-91.70667,
 2026-04-07,469482,Tmin,Wheeling,WV,23,1st coldest,1,* Based on 35 year periods at this station,-14,35,40.05667,-80.72833,
+2026-04-07,660426,Tmin,Arecibo,PR,0,1st coldest,1,* Based on 43 year periods at this station,-62,43,18.34944,-66.7525,
 2026-04-07,53553,Tmin,Greeley,CO,14,1st coldest,1,* Based on 60 year periods at this station,-19,60,40.40222,-104.69917,
 2026-04-08,175736,Tmin,,ME,18,1st coldest,1,* Based on 26 year periods at this station,-9,26,44.63528,-70.00028,
 2026-04-08,176856,Tmin,,ME,19,T-1st coldest,1*,* Based on 27 year periods at this station,-10,27,44.00706,-70.36149,
@@ -3227,6 +3232,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-04-08,457941,Tmin,Spokane,WA,25,T-1st coldest,1*,* Based on 30 year periods at this station,-8,30,47.6812,-117.6267,
 2026-04-08,461672,Tmin,Clarksburg,WV,22,1st coldest,1,* Based on 36 year periods at this station,-19,36,39.30218,-80.22392,
 2026-04-08,464840,Tmin,Keyser,WV,20,T-1st coldest,1*,* Based on 31 year periods at this station,-15,31,39.42127,-79.00513,
+2026-04-08,660426,Tmin,Arecibo,PR,0,1st coldest,1,* Based on 44 year periods at this station,-62,44,18.34944,-66.7525,
 2026-04-08,65273,Tmin,New Haven,CT,27,1st coldest,1,* Based on 54 year periods at this station,-10,54,41.26667,-72.88333,
 2026-04-08,60227,Tmin,,CT,22,T-1st coldest,1*,* Based on 36 year periods at this station,-8,36,41.84167,-73.00861,
 2026-04-09,173570,Tmin,,ME,17,1st coldest,1,* Based on 28 year periods at this station,-11,28,44.3744,-70.3163,
@@ -3268,22 +3274,26 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-04-09,439988,Tmin,,VT,17,1st coldest,1,* Based on 26 year periods at this station,-12,26,44.37472,-72.58222,
 2026-04-09,442790,Tmin,Emporia,VA,25,T-1st coldest,1*,* Based on 42 year periods at this station,-19,42,36.69833,-77.55972,
 2026-04-09,445595,Tmin,Monterey,VA,15,1st coldest,1,* Based on 27 year periods at this station,-16,27,38.30641,-79.71994,
+2026-04-09,660426,Tmin,Arecibo,PR,0,1st coldest,1,* Based on 44 year periods at this station,-62,44,18.34944,-66.7525,
 2026-04-10,226177,Tmin,Natchez,MS,32,1st coldest,1,* Based on 129 year periods at this station,-19,129,31.58889,-91.34083,
 2026-04-10,300889,Tmin,Bridgehampton,NY,23,1st coldest,1,* Based on 93 year periods at this station,-13,93,40.952,-72.2977,
 2026-04-10,390020,Tmin,Aberdeen,SD,13,1st coldest,1,* Based on 133 year periods at this station,-16,133,45.44358,-98.41384,
 2026-04-10,421918,Tmin,,UT,25,1st coldest,1,* Based on 41 year periods at this station,-10,41,41.83278,-112.05583,
+2026-04-10,660426,Tmin,Arecibo,PR,0,1st coldest,1,* Based on 46 year periods at this station,-62,46,18.34944,-66.7525,
 2026-04-11,203661,Tmin,Hastings,MI,12,1st coldest,1,* Based on 122 year periods at this station,-20,122,42.64208,-85.28819,
 2026-04-12,430559,Tmin,Bennington,VT,24,T-1st coldest,1*,* Based on 28 year periods at this station,-7,28,42.8935,-73.24875,
 2026-04-12,94170,Tmin,Hawkinsville,GA,32,1st coldest,1,* Based on 119 year periods at this station,-17,119,33.28417,-83.46806,
 2026-04-13,334672,Tmin,Logan,OH,19,1st coldest,1,* Based on 31 year periods at this station,-17,31,39.52917,-82.385,
 2026-04-14,263114,Tmin,,NV,10,T-1st coldest,1*,* Based on 63 year periods at this station,-20,63,41.56972,-115.21111,
 2026-04-14,504107,Tmin,Juneau,AK,29,T-1st coldest,1*,* Based on 27 year periods at this station,-7,27,58.38667,-134.76611,
+2026-04-14,660426,Tmin,Arecibo,PR,0,1st coldest,1,* Based on 45 year periods at this station,-62,45,18.34944,-66.7525,
+2026-04-15,660426,Tmin,Arecibo,PR,0,1st coldest,1,* Based on 46 year periods at this station,-62,46,18.34944,-66.7525,
 2026-04-15,27880,Tmin,Sierra Vista,AZ,36,T-1st coldest,1*,* Based on 42 year periods at this station,-7,42,31.53699,-110.28073,
 2026-04-16,356750,Tmin,Portland,OR,34,1st coldest,1,* Based on 31 year periods at this station,-9,31,45.56056,-122.53806,
 2026-04-16,452914,Tmin,Forks,WA,28,1st coldest,1,* Based on 111 year periods at this station,-10,111,47.95583,-124.35389,
 2026-04-16,453807,Tmin,Hoquiam,WA,31,T-1st coldest,1*,* Based on 73 year periods at this station,-11,73,46.97288,-123.93074,
 2026-04-16,456114,Tmin,Olympia,WA,27,T-1st coldest,1*,* Based on 79 year periods at this station,-10,79,46.97371,-122.90493,
-2026-04-16,456858,Tmin,,WA,29,T-1st coldest,1*,* Based on 60 year periods at this station,-10,60,47.9375,-124.555,TRUE
+2026-04-16,456858,Tmin,,WA,29,T-1st coldest,1*,* Based on 60 year periods at this station,-10,60,47.9375,-124.555,
 2026-04-16,UILthr,Tmin,Quillayute,WA,29,T-1st coldest,1*,* Based on 60 year periods at this station,-10,60,47.93695,-124.55757,
 2026-04-16,42149,Tmin,Crescent City,CA,35,T-1st coldest,1*,* Based on 29 year periods at this station,-9,29,41.78333,-124.23333,
 2026-04-17,108677,Tmin,Custer County,ID,6,1st coldest,1,* Based on 29 year periods at this station,-12,29,44.17079,-114.92686,
@@ -3344,7 +3354,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-04-20,301979,Tmin,Dansville,NY,26,T-1st coldest,1*,* Based on 32 year periods at this station,-11,32,42.56985,-77.71426,
 2026-04-20,302198,Tmin,Dunkirk--Fredonia,NY,26,1st coldest,1,* Based on 32 year periods at this station,-10,32,42.4932,-79.27623,
 2026-04-20,302615,Tmin,Elmira,NY,23,1st coldest,1,* Based on 41 year periods at this station,-12,41,42.15658,-76.90291,
-2026-04-20,304130,Tmin,Islip,NY,31,1st coldest,1,* Based on 43 year periods at this station,-12,43,40.79389,-73.10167,TRUE
+2026-04-20,304130,Tmin,Islip,NY,31,1st coldest,1,* Based on 43 year periods at this station,-12,43,40.79389,-73.10167,
 2026-04-20,305803,Tmin,New York,NY,36,T-1st coldest,1*,* Based on 65 year periods at this station,-8,65,40.63915,-73.7639,TRUE
 2026-04-20,363830,Tmin,Limerick Township,PA,30,1st coldest,1,* Based on 27 year periods at this station,-10,27,40.23803,-75.55485,
 2026-04-20,369728,Tmin,Williamsport,PA,28,1st coldest,1,* Based on 82 year periods at this station,-13,82,41.24295,-76.92173,
@@ -3401,7 +3411,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-04-21,302198,Tmin,Dunkirk--Fredonia,NY,24,1st coldest,1,* Based on 32 year periods at this station,-13,32,42.4932,-79.27623,
 2026-04-21,302615,Tmin,Elmira,NY,18,1st coldest,1,* Based on 41 year periods at this station,-18,41,42.15658,-76.90291,
 2026-04-21,303294,Tmin,Glens Falls,NY,21,1st coldest,1,* Based on 80 year periods at this station,-14,80,43.33849,-73.61024,
-2026-04-21,304130,Tmin,Islip,NY,33,1st coldest,1,* Based on 43 year periods at this station,-10,43,40.79389,-73.10167,TRUE
+2026-04-21,304130,Tmin,Islip,NY,33,1st coldest,1,* Based on 43 year periods at this station,-10,43,40.79389,-73.10167,
 2026-04-21,305803,Tmin,New York,NY,34,1st coldest,1,* Based on 65 year periods at this station,-11,65,40.63915,-73.7639,TRUE
 2026-04-21,309405,Tmin,Bridgeport--Stamford,NY,27,1st coldest,1,* Based on 73 year periods at this station,-15,73,41.06236,-73.70454,
 2026-04-21,360130,Tmin,Altoona,PA,24,1st coldest,1,* Based on 78 year periods at this station,-18,78,40.29993,-78.3168,
@@ -3454,7 +3464,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-04-26,243753,Tmin,Great Falls,MT,25,1st coldest,1,* Based on 28 year periods at this station,-9,28,47.45972,-111.38472,
 2026-04-27,180186,Tmin,Anne Arundel County,MD,44,T-1st coldest,1*,* Based on 39 year periods at this station,-8,39,38.9913,-76.4891,
 2026-04-27,COUthr,Tmin,Columbia,MO,16,1st coldest,1,* Based on 137 year periods at this station,-33,137,38.81704,-92.21475,
-2026-04-27,231791,Tmin,Columbia,MO,16,1st coldest,1,* Based on 116 year periods at this station,-33,116,38.81694,-92.21833,TRUE
+2026-04-27,231791,Tmin,Columbia,MO,16,1st coldest,1,* Based on 116 year periods at this station,-33,116,38.81694,-92.21833,
 2026-04-27,243558,Tmin,Glasgow,MT,19,T-1st coldest,1*,* Based on 79 year periods at this station,-17,79,48.21416,-106.62139,
 2026-04-27,243753,Tmin,Great Falls,MT,22,1st coldest,1,* Based on 28 year periods at this station,-12,28,47.45972,-111.38472,
 2026-04-27,243996,Tmin,Havre,MT,15,1st coldest,1,* Based on 66 year periods at this station,-18,66,48.54254,-109.76439,
@@ -3493,7 +3503,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-05-02,117457,Tmin,Romeoville,IL,30,1st coldest,1,* Based on 35 year periods at this station,-15,35,41.60413,-88.08497,
 2026-05-02,123413,Tmin,Goshen,IN,29,1st coldest,1,* Based on 30 year periods at this station,-15,30,41.52651,-85.78721,
 2026-05-02,123414,Tmin,,IN,29,1st coldest,1,* Based on 30 year periods at this station,-15,30,41.52651,-85.78721,TRUE
-2026-05-02,128187,Tmin,South Bend,IN,28,1st coldest,1,* Based on 131 year periods at this station,-15,131,41.70722,-86.31639,TRUE
+2026-05-02,128187,Tmin,South Bend,IN,28,1st coldest,1,* Based on 131 year periods at this station,-15,131,41.70722,-86.31639,
 2026-05-02,161232,Tmin,Boyce,LA,47,1st coldest,1,* Based on 51 year periods at this station,-13,51,31.39444,-92.71639,
 2026-05-02,200552,Tmin,Battle Creek,MI,26,1st coldest,1,* Based on 132 year periods at this station,-17,132,42.3678,-85.2634,
 2026-05-02,200711,Tmin,,MI,30,1st coldest,1,* Based on 30 year periods at this station,-12,30,42.12894,-86.41518,
@@ -3523,7 +3533,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-05-03,448801,Tmin,Sussex County,VA,40,T-1st coldest,1*,* Based on 27 year periods at this station,-11,27,36.98269,-77.00137,
 2026-05-03,460921,Tmin,Bluefield,WV,30,1st coldest,1,* Based on 67 year periods at this station,-18,67,37.2978,-81.20358,
 2026-05-03,461672,Tmin,Clarksburg,WV,32,1st coldest,1,* Based on 35 year periods at this station,-16,35,39.30218,-80.22392,
-2026-05-03,464393,Tmin,Ceredo,WV,31,1st coldest,1,* Based on 66 year periods at this station,-20,66,38.365,-82.555,TRUE
+2026-05-03,464393,Tmin,Ceredo,WV,31,1st coldest,1,* Based on 66 year periods at this station,-20,66,38.365,-82.555,
 2026-05-03,466849,Tmin,Parkersburg,WV,30,T-1st coldest,1*,* Based on 74 year periods at this station,-18,74,39.33948,-81.44379,
 2026-05-03,469487,Tmin,Wheeling,WV,34,1st coldest,1,* Based on 32 year periods at this station,-13,32,40.16994,-80.64406,
 2026-05-03,TRIthr,Tmin,Bristol-Johnson City,TN,32,T-1st coldest,1*,* Based on 79 year periods at this station,-17,79,36.47964,-82.39893,
@@ -3537,14 +3547,14 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-05-03,ABYthr,Tmin,Albany,GA,43,1st coldest,1,* Based on 126 year periods at this station,-16,126,31.53642,-84.1958,
 2026-05-03,98969,Tmin,Valdosta,GA,44,1st coldest,1,* Based on 68 year periods at this station,-13,68,30.77629,-83.27393,
 2026-05-03,97847,Tmin,Port Wentworth,GA,46,1st coldest,1,* Based on 83 year periods at this station,-14,83,32.13133,-81.2023,TRUE
-2026-05-03,95443,Tmin,Centerville,GA,39,1st coldest,1,* Based on 78 year periods at this station,-17,78,32.68472,-83.65278,TRUE
+2026-05-03,95443,Tmin,Centerville,GA,39,1st coldest,1,* Based on 78 year periods at this station,-17,78,32.68472,-83.65278,
 2026-05-03,90435,Tmin,Winterville,GA,42,T-1st coldest,1*,* Based on 82 year periods at this station,-13,82,33.94773,-83.32736,
 2026-05-03,90180,Tmin,Emerson,GA,37,1st coldest,1,* Based on 67 year periods at this station,-15,67,34.165,-84.73,
 2026-05-03,86997,Tmin,Pensacola,FL,48,1st coldest,1,* Based on 78 year periods at this station,-15,78,30.47612,-87.18575,TRUE
 2026-05-03,85367,Tmin,Marianna,FL,45,1st coldest,1,* Based on 39 year periods at this station,-15,39,30.83696,-85.18352,
 2026-05-03,81986,Tmin,Crestview,FL,40,1st coldest,1,* Based on 52 year periods at this station,-17,52,30.77715,-86.51938,
 2026-05-03,80211,Tmin,,FL,50,1st coldest,1,* Based on 95 year periods at this station,-11,95,29.72583,-85.02056,
-2026-05-03,15478,Tmin,Mobile,AL,43,1st coldest,1,* Based on 79 year periods at this station,-17,79,30.68833,-88.24556,TRUE
+2026-05-03,15478,Tmin,Mobile,AL,43,1st coldest,1,* Based on 79 year periods at this station,-17,79,30.68833,-88.24556,
 2026-05-03,12372,Tmin,Dothan,AL,47,1st coldest,1,* Based on 62 year periods at this station,-13,62,31.31767,-85.44324,
 2026-05-03,154746,Tmin,Lexington-Fayette County,KY,32,T-1st coldest,1*,* Based on 142 year periods at this station,-19,142,38.03391,-84.61138,TRUE
 2026-05-03,154951,Tmin,Louisville,KY,35,1st coldest,1,* Based on 36 year periods at this station,-18,36,38.23021,-85.66294,
@@ -3671,7 +3681,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-05-07,297283,Tmin,Raton,NM,21,1st coldest,1,* Based on 42 year periods at this station,-16,42,36.74177,-104.50764,
 2026-05-07,298078,Tmin,Santa Fe,NM,28,1st coldest,1,* Based on 43 year periods at this station,-12,43,35.61096,-106.09574,
 2026-05-07,299153,Tmin,Tucumcari,NM,35,T-1st coldest,1*,* Based on 54 year periods at this station,-13,54,35.18052,-103.60144,
-2026-05-07,320819,Tmin,Bismarck,ND,22,T-1st coldest,1*,* Based on 152 year periods at this station,-17,152,46.7825,-100.75722,TRUE
+2026-05-07,320819,Tmin,Bismarck,ND,22,T-1st coldest,1*,* Based on 152 year periods at this station,-17,152,46.7825,-100.75722,
 2026-05-07,324413,Tmin,Jamestown,ND,24,T-1st coldest,1*,* Based on 78 year periods at this station,-15,78,46.92586,-98.67037,
 2026-05-07,345066,Tmin,Lawton,OK,42,1st coldest,1,* Based on 26 year periods at this station,-13,26,34.55771,-98.4172,
 2026-05-07,346661,Tmin,Oklahoma City,OK,39,1st coldest,1,* Based on 79 year periods at this station,-15,79,35.38843,-97.60035,TRUE
@@ -3913,6 +3923,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-06-01,20288,Tmin,Apache Junction,AZ,55,1st coldest,1,* Based on 39 year periods at this station,-9,39,33.4625,-111.48139,
 2026-06-02,198368,Tmin,,MA,40,1st coldest,1,* Based on 29 year periods at this station,-13,29,41.9561,-71.1395,
 2026-06-02,310627,Tmin,Beaufort,NC,57,1st coldest,1,* Based on 27 year periods at this station,-10,27,34.73258,-76.65659,
+2026-06-02,LITthr,Tmin,Little Rock,AR,30,1st coldest,1,* Based on 147 year periods at this station,-35,147,34.72727,-92.2358,
 2026-06-02,JFKthr,Tmin,New York-Kennedy Airport,NY,50,1st coldest,1,* Based on 69 year periods at this station,-8,69,40.63915,-73.7639,
 2026-06-02,ISPthr,Tmin,Islip,NY,46,1st coldest,1,* Based on 43 year periods at this station,-10,43,40.79389,-73.10181,
 2026-06-02,BDLthr,Tmin,Hartford,CT,40,1st coldest,1,* Based on 122 year periods at this station,-14,122,41.93742,-72.68202,
@@ -3924,7 +3935,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-06-02,270694,Tmin,Berlin,NH,31,1st coldest,1,* Based on 25 year periods at this station,-12,25,44.57604,-71.1782,
 2026-06-02,288201,Tmin,Lumberton Township,NJ,44,1st coldest,1,* Based on 27 year periods at this station,-13,27,39.94076,-74.84075,
 2026-06-02,303294,Tmin,Glens Falls,NY,37,1st coldest,1,* Based on 82 year periods at this station,-12,82,43.33849,-73.61024,
-2026-06-02,304130,Tmin,Islip,NY,46,1st coldest,1,* Based on 43 year periods at this station,-10,43,40.79389,-73.10167,TRUE
+2026-06-02,304130,Tmin,Islip,NY,46,1st coldest,1,* Based on 43 year periods at this station,-10,43,40.79389,-73.10167,
 2026-06-02,305803,Tmin,New York,NY,50,1st coldest,1,* Based on 64 year periods at this station,-8,64,40.63915,-73.7639,TRUE
 2026-06-02,307134,Tmin,Riverhead,NY,45,T-1st coldest,1*,* Based on 86 year periods at this station,-11,86,40.96194,-72.71583,
 2026-06-02,309405,Tmin,Bridgeport--Stamford,NY,46,1st coldest,1,* Based on 72 year periods at this station,-9,72,41.06236,-73.70454,
@@ -4062,6 +4073,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-06-16,55018,Tmin,Limon,CO,39,T-1st coldest,1*,* Based on 53 year periods at this station,-9,53,39.27332,-103.66737,
 2026-06-16,55017,Tmin,Limon,CO,39,1st coldest,1,* Based on 52 year periods at this station,-9,52,39.27332,-103.66737,TRUE
 2026-06-17,PHLthr,Tmin,Philadelphia,PA,44,T-1st coldest,1*,* Based on 153 year periods at this station,-21,153,39.87326,-75.22681,
+2026-06-17,CIDthr,Tmin,Cedar Rapids,IA,13,1st coldest,1,* Based on 132 year periods at this station,-47,132,41.88292,-91.72459,
 2026-06-17,420072,Tmin,,UT,24,1st coldest,1,* Based on 51 year periods at this station,-19,51,40.59058,-111.63703,
 2026-06-18,215441,Tmin,Minneapolis--St. Paul,MN,50,T-1st coldest,1*,* Based on 29 year periods at this station,-9,29,45.06222,-93.35107,
 2026-06-18,504107,Tmin,Juneau,AK,47,T-1st coldest,1*,* Based on 27 year periods at this station,-3,27,58.38667,-134.76611,
@@ -4077,6 +4089,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-06-20,216841,Tmin,,MN,51,T-1st coldest,1*,* Based on 30 year periods at this station,-8,30,44.54827,-95.08042,
 2026-06-20,217370,Tmin,Minneapolis--St. Paul,MN,52,1st coldest,1,* Based on 29 year periods at this station,-9,29,44.93194,-93.05556,
 2026-06-20,417698,Tmin,Rockport,TX,74,T-1st coldest,1*,* Based on 26 year periods at this station,-5,26,28.08366,-97.04669,
+2026-06-21,660158,Tmin,Aibonito,PR,7,1st coldest,1,* Based on 75 year periods at this station,-61,75,18.12806,-66.26417,
 2026-06-21,210944,Tmin,Brainerd,MN,43,1st coldest,1,* Based on 30 year periods at this station,-12,30,46.40206,-94.12734,
 2026-06-21,50130,Tmin,Alamosa,CO,33,1st coldest,1,* Based on 79 year periods at this station,-9,79,37.43931,-105.8618,
 2026-06-22,117388,Tmin,Rock Island,IL,48,1st coldest,1,* Based on 40 year periods at this station,-15,40,41.51667,-90.56667,
@@ -4104,7 +4117,9 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-06-26,CAEthr,Tmin,Columbia,SC,61,1st coldest,1,* Based on 140 year periods at this station,-10,140,33.94225,-81.11802,
 2026-06-26,273850,Tmin,Hanover,NH,37,1st coldest,1,* Based on 132 year periods at this station,-21,132,43.7052,-72.2855,
 2026-06-27,273850,Tmin,Hanover,NH,38,1st coldest,1,* Based on 132 year periods at this station,-21,132,43.7052,-72.2855,
+2026-06-28,DCAthr,Tmin,Washington,DC,33,1st coldest,1,* Based on 155 year periods at this station,-38,155,38.84721,-77.03454,
 2026-06-28,262710,Tmin,Eureka,NV,30,1st coldest,1,* Based on 29 year periods at this station,-16,29,39.60111,-116.00528,
+2026-06-28,448906,Tmin,Arlington,VA,33,1st coldest,1,* Based on 97 year periods at this station,-38,97,38.84721,-77.03454,
 2026-06-28,500546,Tmin,Barrow,AK,24,1st coldest,1,* Based on 109 year periods at this station,-10,109,71.28703,-156.73938,
 2026-06-28,49203,Tmin,,CA,53,1st coldest,1,* Based on 29 year periods at this station,-5,29,38.37753,-121.95854,
 2026-06-28,47824,Tmin,San Jose,CA,54,1st coldest,1,* Based on 28 year periods at this station,-3,28,37.35938,-121.92444,
@@ -4151,6 +4166,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-07-01,45785,Tmin,Montague,CA,40,1st coldest,1,* Based on 31 year periods at this station,-12,31,41.78151,-122.471,
 2026-07-01,26513,Tmin,Picacho,AZ,66,T-1st coldest,1*,* Based on 37 year periods at this station,-11,37,32.6463,-111.4017,
 2026-07-02,355396,Tmin,Meacham,OR,31,T-1st coldest,1*,* Based on 55 year periods at this station,-10,55,45.51139,-118.42472,
+2026-07-02,366992,Tmin,Pittsburgh,PA,25,1st coldest,1,* Based on 46 year periods at this station,-38,46,40.3551,-79.92145,
 2026-07-02,421002,Tmin,Bryce Canyon,UT,32,T-1st coldest,1*,* Based on 59 year periods at this station,-10,59,37.70127,-112.14897,
 2026-07-02,500275,Tmin,Anchorage,AK,43,1st coldest,1,* Based on 28 year periods at this station,-8,28,61.15611,-149.98361,
 2026-07-02,500277,Tmin,Anchorage,AK,48,1st coldest,1,* Based on 29 year periods at this station,-5,29,61.1786,-149.96509,
@@ -4163,7 +4179,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-07-03,292440,Tmin,Deming,NM,56,1st coldest,1,* Based on 47 year periods at this station,-10,47,32.25923,-107.72056,
 2026-07-03,504107,Tmin,Juneau,AK,47,1st coldest,1,* Based on 26 year periods at this station,-5,26,58.38667,-134.76611,
 2026-07-03,INWthr,Tmin,Winslow,AZ,49,T-1st coldest,1*,* Based on 112 year periods at this station,-12,112,35.02795,-110.72206,
-2026-07-03,29439,Tmin,Winslow,AZ,49,T-1st coldest,1*,* Based on 118 year periods at this station,-12,118,35.02806,-110.72083,TRUE
+2026-07-03,29439,Tmin,Winslow,AZ,49,T-1st coldest,1*,* Based on 118 year periods at this station,-12,118,35.02806,-110.72083,
 2026-07-04,ALSthr,Tmin,Alamosa,CO,34,1st coldest,1,* Based on 95 year periods at this station,-12,95,37.43931,-105.8618,
 2026-07-04,248211,Tmin,Thompson Falls,MT,35,1st coldest,1,* Based on 70 year periods at this station,-16,70,47.59333,-115.35944,
 2026-07-04,293422,Tmin,Gallup,NM,42,T-1st coldest,1*,* Based on 53 year periods at this station,-10,53,35.50857,-108.79319,
@@ -4188,17 +4204,23 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-07-07,20288,Tmin,Apache Junction,AZ,67,T-1st coldest,1*,* Based on 39 year periods at this station,-9,39,33.4625,-111.48139,
 2026-07-09,297008,Tmin,Portales,NM,50,1st coldest,1,* Based on 108 year periods at this station,-16,108,34.17417,-103.35194,
 2026-07-10,86076,Tmin,Naples,FL,73,T-1st coldest,1*,* Based on 25 year periods at this station,-3,25,26.15498,-81.77514,
+2026-07-10,297008,Tmin,Portales,NM,24,1st coldest,1,* Based on 109 year periods at this station,-42,109,34.17417,-103.35194,
 2026-07-10,356750,Tmin,Portland,OR,53,T-1st coldest,1*,* Based on 31 year periods at this station,-3,31,45.56056,-122.53806,
+2026-07-11,297008,Tmin,Portales,NM,20,1st coldest,1,* Based on 108 year periods at this station,-46,108,34.17417,-103.35194,
 2026-07-11,47824,Tmin,San Jose,CA,55,T-1st coldest,1*,* Based on 29 year periods at this station,-3,29,37.35938,-121.92444,
 2026-07-11,43861,Tmin,Hayward,CA,54,T-1st coldest,1*,* Based on 28 year periods at this station,-3,28,37.65886,-122.12116,
 2026-07-12,86997,Tmin,Pensacola,FL,70,T-1st coldest,1*,* Based on 78 year periods at this station,-5,78,30.47612,-87.18575,
+2026-07-13,297008,Tmin,Portales,NM,24,1st coldest,1,* Based on 110 year periods at this station,-42,110,34.17417,-103.35194,
 2026-07-13,457585,Tmin,Shelton,WA,42,1st coldest,1,* Based on 28 year periods at this station,-10,28,47.23842,-123.14147,
 2026-07-14,85604,Tmin,,FL,70,1st coldest,1,* Based on 27 year periods at this station,-5,27,28.09969,-80.6356,
+2026-07-14,297008,Tmin,Portales,NM,34,1st coldest,1,* Based on 110 year periods at this station,-32,110,34.17417,-103.35194,
 2026-07-14,413431,Tmin,Galveston,TX,73,T-1st coldest,1*,* Based on 42 year periods at this station,-7,42,29.26667,-94.86667,
 2026-07-14,OGGthr,Tmin,Kahului,HI,65,1st coldest,1,* Based on 35 year periods at this station,-7,35,20.88871,-156.43452,
+2026-07-15,297008,Tmin,Portales,NM,27,1st coldest,1,* Based on 111 year periods at this station,-40,111,34.17417,-103.35194,
 2026-07-15,411255,Tmin,Burnet,TX,68,T-1st coldest,1*,* Based on 22 year periods at this station,-5,22,30.74067,-98.23539,
 2026-07-15,506867,Tmin,Palmer,AK,47,T-1st coldest,1*,* Based on 29 year periods at this station,-4,29,61.59505,-149.09175,
 2026-07-16,BOSthr,Tmin,Boston,MA,51,1st coldest,1,* Based on 155 year periods at this station,-15,155,42.36057,-71.00975,
+2026-07-16,297008,Tmin,Portales,NM,29,1st coldest,1,* Based on 111 year periods at this station,-38,111,34.17417,-103.35194,
 2026-07-16,500275,Tmin,Anchorage,AK,48,T-1st coldest,1*,* Based on 29 year periods at this station,-4,29,61.15611,-149.98361,
 2026-07-16,500277,Tmin,Anchorage,AK,50,T-1st coldest,1*,* Based on 29 year periods at this station,-4,29,61.1786,-149.96509,
 2026-07-16,506867,Tmin,Palmer,AK,45,1st coldest,1,* Based on 29 year periods at this station,-6,29,61.59505,-149.09175,
@@ -4281,7 +4303,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-07-24,297008,Tmin,Portales,NM,49,1st coldest,1,* Based on 112 year periods at this station,-18,112,34.17417,-103.35194,
 2026-07-24,302198,Tmin,Dunkirk--Fredonia,NY,49,1st coldest,1,* Based on 33 year periods at this station,-13,33,42.4932,-79.27623,
 2026-07-24,302615,Tmin,Elmira,NY,43,1st coldest,1,* Based on 42 year periods at this station,-15,42,42.15658,-76.90291,
-2026-07-24,304130,Tmin,Islip,NY,58,T-1st coldest,1*,* Based on 43 year periods at this station,-10,43,40.79389,-73.10167,TRUE
+2026-07-24,304130,Tmin,Islip,NY,58,T-1st coldest,1*,* Based on 43 year periods at this station,-10,43,40.79389,-73.10167,
 2026-07-24,331576,Tmin,Cincinnati,OH,56,T-1st coldest,1*,* Based on 74 year periods at this station,-10,74,39.106,-84.41609,
 2026-07-24,332651,Tmin,Fairfield,OH,47,1st coldest,1,* Based on 112 year periods at this station,-18,112,39.35,-84.58333,
 2026-07-24,333483,Tmin,Cincinnati,OH,47,1st coldest,1,* Based on 112 year periods at this station,-18,112,39.35,-84.58333,TRUE
@@ -4327,6 +4349,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-07-27,47971,Tmin,Santa Rosa,CA,47,1st coldest,1,* Based on 29 year periods at this station,-5,29,38.50369,-122.81101,
 2026-07-27,43244,Tmin,Fremont,CA,53,1st coldest,1,* Based on 30 year periods at this station,-4,30,37.54222,-122.01583,
 2026-07-28,229003,Tmin,Tupelo,MS,46,1st coldest,1,* Based on 64 year periods at this station,-27,64,34.26224,-88.77127,
+2026-07-28,PWMthr,Tmin,Portland,ME,19,1st coldest,1,* Based on 153 year periods at this station,-43,153,43.64244,-70.30443,
 2026-07-28,47971,Tmin,Santa Rosa,CA,50,T-1st coldest,1*,* Based on 29 year periods at this station,-2,29,38.50369,-122.81101,
 2026-07-29,503275,Tmin,,AK,32,T-1st coldest,1*,* Based on 41 year periods at this station,-15,41,64.9766,-147.5211,
 2026-07-29,504986,Tmin,Kodiak,AK,40,1st coldest,1,* Based on 94 year periods at this station,-11,94,57.75071,-152.4881,
@@ -4445,6 +4468,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-08-22,410145,Tmin,Alice,TX,66,1st coldest,1,* Based on 34 year periods at this station,-8,34,27.74131,-98.02507,
 2026-08-22,416750,Tmin,Palacios,TX,66,T-1st coldest,1*,* Based on 84 year periods at this station,-12,84,28.7248,-96.25353,
 2026-08-23,215443,Tmin,Minneapolis--St. Paul,MN,51,T-1st coldest,1*,* Based on 29 year periods at this station,-10,29,44.83214,-93.47051,
+2026-08-23,418653,Tmin,San Antonio,TX,38,1st coldest,1,* Based on 26 year periods at this station,-37,26,29.33896,-98.47198,
 2026-08-25,445120,Tmin,Timberlake,VA,51,T-1st coldest,1*,* Based on 97 year periods at this station,-12,97,37.32126,-79.20649,TRUE
 2026-08-25,460921,Tmin,Bluefield,WV,51,T-1st coldest,1*,* Based on 67 year periods at this station,-9,67,37.2978,-81.20358,
 2026-08-25,LYHthr,Tmin,Lynchburg,VA,51,T-1st coldest,1*,* Based on 134 year periods at this station,-12,134,37.32126,-79.20649,
@@ -4505,9 +4529,12 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-09-15,356750,Tmin,Portland,OR,46,1st coldest,1,* Based on 31 year periods at this station,-7,31,45.56056,-122.53806,
 2026-09-15,45785,Tmin,Montague,CA,36,1st coldest,1,* Based on 30 year periods at this station,-10,30,41.78151,-122.471,
 2026-09-17,356750,Tmin,Portland,OR,47,1st coldest,1,* Based on 31 year periods at this station,-6,31,45.56056,-122.53806,
+2026-09-18,448903,Tmin,Washington,VA,23,1st coldest,1,* Based on 65 year periods at this station,-34,65,38.93485,-77.44728,TRUE
+2026-09-18,IADthr,Tmin,Sterling-Dulles Airport,VA,23,1st coldest,1,* Based on 64 year periods at this station,-34,64,38.93485,-77.44728,
 2026-09-18,83165,Tmin,Miami,FL,73,T-1st coldest,1*,* Based on 30 year periods at this station,-4,30,26.07875,-80.16223,
 2026-09-20,83165,Tmin,Miami,FL,73,T-1st coldest,1*,* Based on 30 year periods at this station,-4,30,26.07875,-80.16223,
 2026-09-21,47902,Tmin,Santa Barbara,CA,43,T-1st coldest,1*,* Based on 129 year periods at this station,-16,129,34.4167,-119.6844,
+2026-09-23,117382,Tmin,Rockford,IL,18,1st coldest,1,* Based on 76 year periods at this station,-33,76,42.19325,-89.09335,
 2026-09-23,502102,Tmin,Cold Bay,AK,30,1st coldest,1,* Based on 77 year periods at this station,-12,77,55.22068,-162.7323,
 2026-09-24,302198,Tmin,Dunkirk--Fredonia,NY,39,T-1st coldest,1*,* Based on 31 year periods at this station,-12,31,42.4932,-79.27623,
 2026-09-24,430559,Tmin,Bennington,VT,32,1st coldest,1,* Based on 27 year periods at this station,-14,27,42.8935,-73.24875,
