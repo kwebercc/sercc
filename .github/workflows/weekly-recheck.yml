@@ -1,0 +1,52 @@
+name: Weekly re-check
+
+on:
+  schedule:
+    # Sundays at 02:47 UTC, which is Saturday evening in the U.S. (GitHub can start it late.)
+    - cron: "47 2 * * 0"
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Start date (YYYY-MM-DD). Leave blank to check last year and this year."
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-records
+  cancel-in-progress: false
+
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Compare saved records with SERCC
+        run: node scripts/recheck.mjs
+        env:
+          START_DATE: ${{ inputs.start }}
+
+      - name: Check temperatures and update the logs
+        if: always()
+        run: node scripts/review.mjs
+
+      - name: Commit new records
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Weekly re-check $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git pull --rebase
+          git push
