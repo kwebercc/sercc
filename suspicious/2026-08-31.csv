@@ -1,0 +1,3 @@
+reason,decision,notes,date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon
+Station has two different readings for this day,,,2026-08-31,668812,Tmax,San Juan,PR,96,1st warmest,1,* Based on 71 year periods at this station,7,71,18.4325,-66.01083
+Station has two different readings for this day,,,2026-08-31,668812,Tmax,San Juan,PR,94,T-1st warmest,1*,* Based on 71 year periods at this station,5,71,18.4325,-66.01083
