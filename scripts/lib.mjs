@@ -45,8 +45,8 @@ const csvCell = (v) => {
   return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
 
-export function formatCsv(rows) {
-  return [COLUMNS.join(","), ...rows.map((r) => COLUMNS.map((c) => csvCell(r[c])).join(","))].join("\n") + "\n";
+export function formatCsv(rows, columns = COLUMNS) {
+  return [columns.join(","), ...rows.map((r) => columns.map((c) => csvCell(r[c])).join(","))].join("\n") + "\n";
 }
 
 // Compare numbers as numbers, so "35.890" matches "35.89" (Google Sheets did this automatically)
@@ -74,6 +74,25 @@ const dupKey = (r) =>
 
 const isCoop = (r) => /^\d+$/.test(String(r.id).trim());
 
+// A COOP row is also a duplicate when a ThreadEx station within this distance has the same
+// temperature AND the same departure from normal: it's the same thermometer listed twice,
+// with slightly different coordinates. Two ThreadEx stations are never merged.
+const SAME_SITE_KM = 3;
+const SAME_SPOT_KM = 0.1;   // practically identical coordinates: matching temperature is enough
+
+function distanceKm(a, b) {
+  const rad = Math.PI / 180;
+  const h = Math.sin(((b.lat - a.lat) * rad) / 2) ** 2 +
+    Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(((b.lon - a.lon) * rad) / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}
+
+function sameSite(threadex, coop) {
+  if (asNumber(threadex.value) !== asNumber(coop.value)) return false;
+  const km = distanceKm(threadex, coop);
+  return km <= SAME_SPOT_KM || (km <= SAME_SITE_KM && asNumber(threadex.dfn) === asNumber(coop.dfn));
+}
+
 // Marks the redundant rows with duplicate = TRUE. Nothing is deleted.
 // Keeper: ThreadEx (non-numeric id) beats COOP (numeric id); ties go to the earliest row.
 export function flagDuplicates(rows) {
@@ -89,6 +108,21 @@ export function flagDuplicates(rows) {
     for (const i of idx) {
       rows[i].duplicate = i === keeper ? "" : "TRUE";
       if (i !== keeper) redundant++;
+    }
+  }
+
+  const days = new Map();   // same day and type
+  for (const r of rows) {
+    const k = `${r.date}|${r.type}`;
+    if (!days.has(k)) days.set(k, { threadex: [], coop: [] });
+    days.get(k)[isCoop(r) ? "coop" : "threadex"].push(r);
+  }
+  for (const { threadex, coop } of days.values()) {
+    for (const c of coop) {
+      if (c.duplicate !== "TRUE" && threadex.some((t) => sameSite(t, c))) {
+        c.duplicate = "TRUE";
+        redundant++;
+      }
     }
   }
   return redundant;
