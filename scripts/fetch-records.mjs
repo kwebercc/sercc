@@ -10,6 +10,7 @@
 //   LOOKBACK_DAYS          how many days back from yesterday to check on a normal run (default 1 = yesterday only)
 //   RECORDS_TZ             time zone that decides what "yesterday" is (default America/New_York)
 import { saveRecords } from "./lib.mjs";
+import { implausible, describe } from "./plausible.mjs";
 
 const TZ = process.env.RECORDS_TZ || "America/New_York";
 const LOOKBACK_DAYS = Math.max(1, parseInt(process.env.LOOKBACK_DAYS || "1", 10) || 1);
@@ -91,11 +92,11 @@ async function getRecs(date) {
         type,
         city: d.city,
         state: d.state,
-        value_F: d.value,
+        value: d.value,
         ranktext: d.ranktext,
         rank: d.rank,
-        POR: d.dfnlabel,
-        anomaly: parseFloat(d.dfn),                                    // strips any + sign
+        dfnlabel: d.dfnlabel,
+        dfn: parseFloat(d.dfn),                                    // strips any + sign
         years: parseInt(String(d.dfnlabel ?? "").match(/\d+/)?.[0], 10),
         lat: d.lat,
         lon: d.lon,
@@ -118,7 +119,12 @@ const failed = [];
 for (const [i, date] of dates.entries()) {
   if (i > 0) await sleep(PAUSE_MS);
   try {
-    const records = await getRecs(date);
+    const listed = await getRecs(date);
+    const records = listed.filter((r) => !implausible(r));   // limits are in plausible.mjs
+    for (const r of listed) {
+      const why = implausible(r);
+      if (why) console.log(`  skipped: ${describe(r, why)}`);
+    }
     const saved = saveRecords(records);   // written day by day, so a long backfill keeps its progress
     const added = saved.reduce((n, s) => n + s.added, 0);
     const tmax = records.filter((r) => r.type === "Tmax").length;

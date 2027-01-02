@@ -17514,7 +17514,6 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-08-05,298078,Tmax,Santa Fe,NM,98,1st warmest,1,* Based on 44 year periods at this station,11,44,35.61096,-106.09574,
 2026-08-05,350328,Tmax,Astoria,OR,82,1st warmest,1,* Based on 74 year periods at this station,14,74,46.15694,-123.8825,
 2026-08-05,357326,Tmax,Roseburg,OR,99,T-1st warmest,1*,* Based on 61 year periods at this station,12,61,43.23367,-123.35775,
-2026-08-05,413284,Tmax,Dallas--Fort Worth--Arlington,TX,392,1st warmest,1,* Based on 46 year periods at this station,295,46,32.82478,-97.36403,
 2026-08-05,420788,Tmax,Bluff,UT,104,1st warmest,1,* Based on 108 year periods at this station,10,108,37.28278,-109.55778,
 2026-08-05,421002,Tmax,Bryce Canyon,UT,89,T-1st warmest,1*,* Based on 58 year periods at this station,9,58,37.70127,-112.14897,
 2026-08-05,421267,Tmax,Cedar City,UT,98,T-1st warmest,1*,* Based on 79 year periods at this station,8,79,37.70672,-113.09698,
