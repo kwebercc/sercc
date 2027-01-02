@@ -3060,6 +3060,7 @@ date,id,type,city,state,value,ranktext,rank,dfnlabel,dfn,years,lat,lon,duplicate
 2026-03-21,502871,Tmin,Ester,AK,-28,1st coldest,1,* Based on 28 year periods at this station,-24,28,64.91111,-147.92417,
 2026-03-21,503304,Tmin,Glennallen,AK,-26,1st coldest,1,* Based on 55 year periods at this station,-26,55,62.1086,-145.5331,
 2026-03-21,BIGthr,Tmin,Unorganized Borough,AK,-26,1st coldest,1,* Based on 83 year periods at this station,-30,83,63.99312,-145.72134,
+2026-03-21,417698,Tmin,Rockport,TX,0,1st coldest,1,* Based on 26 year periods at this station,-60,26,28.08366,-97.04669,
 2026-03-22,501987,Tmin,Circle,AK,-34,T-1st coldest,1*,* Based on 56 year periods at this station,-23,56,65.48611,-144.63639,
 2026-03-22,503304,Tmin,Glennallen,AK,-23,T-1st coldest,1*,* Based on 54 year periods at this station,-24,54,62.1086,-145.5331,
 2026-03-22,503905,Tmin,Iliamna,AK,-17,1st coldest,1,* Based on 82 year periods at this station,-33,82,59.74922,-154.90903,
